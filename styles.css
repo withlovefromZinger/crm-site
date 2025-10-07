@@ -1,0 +1,23 @@
+:root { --bg:#fff; --text:#111; --muted:#6b7280; --border:#e5e7eb; --accent:#2563eb; --accent-2:#10b981; --warn:#ef4444; }
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);margin:0;padding:24px;max-width:1000px;margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+h1{font-size:22px;margin:0}
+h2{font-size:18px;margin:16px 0 8px}
+.actions button{margin-left:8px}
+button{padding:8px 12px;border:1px solid var(--border);background:#f8fafc;border-radius:8px;cursor:pointer}
+button.secondary{background:#fff}
+button.danger{border-color:#fecaca;background:#fee2e2}
+button:active{transform:translateY(1px)}
+.filters{display:flex;gap:12px;align-items:end;margin:8px 0 16px}
+.filters label{display:grid;gap:6px;font-size:14px}
+input,select{padding:8px;border:1px solid var(--border);border-radius:8px;min-width:220px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{width:auto;border-bottom:1px solid var(--border);padding:10px;text-align:left;vertical-align:middle}
+.muted{color:var(--muted)}
+.form .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.row{display:flex;gap:8px;align-items:center}
+.badge{padding:4px 8px;border-radius:100px;border:1px solid var(--border);font-size:12px}
+.badge.active{background:#ecfdf5;border-color:#a7f3d0}
+.badge.inactive{background:#fef2f2;border-color:#fecaca}

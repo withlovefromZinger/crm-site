@@ -1,0 +1,44 @@
+[
+  {
+    "id": "7e4e2d4a-5baf-4c7a-9d2f-2b9f6e3b9a10",
+    "name": "Anna Petrova",
+    "email": "anna.petrova@example.com",
+    "phone": "+7 999 111-22-33",
+    "status": "активный"
+  },
+  {
+    "id": "c2f1a9f2-9b21-4a4a-9d79-1af6d5d807a3",
+    "name": "Dmitry Ivanov",
+    "email": "dmitry.ivanov@example.com",
+    "phone": "+7 999 222-33-44",
+    "status": "активный"
+  },
+  {
+    "id": "a8b1f0bc-1d2e-4c7d-9c33-3a6f5ef9c21a",
+    "name": "Elena Sidorova",
+    "email": "elena.sidorova@example.com",
+    "phone": "+7 999 333-44-55",
+    "status": "неактивный"
+  },
+  {
+    "id": "3be1f54d-0a6e-49f9-9d3f-7bf8c3a2e5d1",
+    "name": "Sergey Volkov",
+    "email": "sergey.volkov@example.com",
+    "phone": "+7 999 444-55-66",
+    "status": "активный"
+  },
+  {
+    "id": "9d8c7b6a-1e2f-4a3b-8c9d-0f1e2d3c4b5a",
+    "name": "Olga Smirnova",
+    "email": "olga.smirnova@example.com",
+    "phone": "+7 999 555-66-77",
+    "status": "неактивный"
+  },
+  {
+    "id": "f1a2b3c4-d5e6-47f8-9a0b-1c2d3e4f5a6b",
+    "name": "Pavel Morozov",
+    "email": "pavel.morozov@example.com",
+    "phone": "+7 999 666-77-88",
+    "status": "активный"
+  }
+]

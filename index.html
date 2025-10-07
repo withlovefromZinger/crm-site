@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакты CRM — демо</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Контакты CRM — демо</h1>
+    <div class="actions">
+      <button id="btn-refresh">Обновить</button>
+      <button id="btn-reset" class="secondary">Сбросить данные</button>
+    </div>
+  </header>
+
+  <section class="filters">
+    <label>
+      Статус:
+      <select id="filter-status">
+        <option value="">Все</option>
+        <option value="активный">Активные</option>
+        <option value="неактивный">Неактивные</option>
+      </select>
+    </label>
+    <label>
+      Поиск:
+      <input id="filter-q" placeholder="Имя, email или телефон" />
+    </label>
+    <button id="btn-apply">Применить</button>
+  </section>
+
+  <section class="table-wrap">
+    <table id="tbl">
+      <thead>
+        <tr>
+          <th>Имя</th>
+          <th>Email</th>
+          <th>Телефон</th>
+          <th>Статус</th>
+          <th style="width:160px"></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" class="muted" style="display:none">Записей не найдено</p>
+  </section>
+
+  <section class="form">
+    <h2>Добавить / изменить контакт</h2>
+    <form id="form-contact">
+      <input type="hidden" name="id" id="id" />
+      <div class="grid">
+        <label>Имя
+          <input name="name" id="name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" id="email" required />
+        </label>
+        <label>Телефон
+          <input name="phone" id="phone" placeholder="+7 999 000-00-00" required />
+        </label>
+        <label>Статус
+          <select name="status" id="status">
+            <option value="активный">активный</option>
+            <option value="неактивный">неактивный</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <button type="submit">Сохранить</button>
+        <button type="button" id="btn-clear" class="secondary">Очистить форму</button>
+      </div>
+      <p id="msg" class="muted"></p>
+    </form>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
